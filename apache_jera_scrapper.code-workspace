@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../.pytest_cache"
+		},
+		{
+			"path": "../apache-jira-scraper"
+		},
+		{
+			"path": "../data"
+		},
+		{
+			"path": "../src"
+		},
+		{
+			"path": "../src/__pycache__"
+		},
+		{
+			"path": "../tests"
+		},
+		{
+			"path": "../tests/__pycache__"
+		}
+	],
+	"settings": {}
+}
